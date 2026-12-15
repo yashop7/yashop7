@@ -1,46 +1,11 @@
-<!--
-TABLE OF CONTENTS
-- [Badges](#badges)
-- [Visitor Count](#visitor-count)
-- [About Me](#about-me)
-- [Skills](#skills)
-- [GitHub Stats](#github-stats)
-- [Coding Activity](#coding-activity)
-- [Trophies & Achievements](#trophies--achievements)
-- [Pinned Projects](#pinned-projects)
-- [Visitor Map](#visitor-map)
-- [More Details](#more-details)
-- [Contact & Social](#contact--social)
--->
+<p><a href="https://yashtwt.me"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/hero-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/hero.svg" width="100%" align="top" alt="Yash Gussian, full-stack engineer in Delhi NCR. I take ideas to production. GSoC 2025 at Jitsi, Summer of Bitcoin 2025 at Angor. Open to work."></picture></a></p>
 
-## Badges
-<p align="center">
-  <a href="https://github.com/yashop7"><img src="https://img.shields.io/github/followers/yashop7?logo=github&style=for-the-badge&logoColor=white&labelColor=131820&color=FFFFFF" alt="Followers" /></a>
-  <a href="https://github.com/yashop7"><img src="https://img.shields.io/github/stars/yashop7?logo=github&style=for-the-badge&logoColor=white&labelColor=131820&color=FFFFFF" alt="Stars" /></a>
-  <img src="https://hits.sh/github.com/yashop7/hits.svg?style=for-the-badge&label=Visitor%20Count&color=FFFFFF&labelColor=131820" alt="Visitor Count" style="border-radius: 0.5rem;" />
-</p>
+<p><a href="https://github.com/yashop7/GSOC-2025-JITSI"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-jitsi-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-jitsi.svg" width="100%" align="top" alt="Jitsi Meet whiteboard. Google Summer of Code 2025. Cut multi-user latency by 30 to 60%, engineered a pluggable S3-compatible storage backend and wired in Prometheus."></picture></a><a href="https://www.notion.so/Angor-Work-2d6efaaec8728043a21aeabd8c2ab6cc"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-angor-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-angor.svg" width="100%" align="top" alt="Angor. Summer of Bitcoin 2025. Shipped investor onboarding, project creation and profiles end to end for a decentralized funding protocol."></picture></a><a href="https://stanx.yashtwt.me"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-stanx-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-stanx.svg" width="100%" align="top" alt="StanX. Real-time prediction market on a peer-to-peer order book. Rust core, lock-free reads, WebSocket diffs, ~400ms end to end."></picture></a><a href="https://exchange.yashtwt.me"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-exchange-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-exchange.svg" width="100%" align="top" alt="Exchange. In-memory matching engine with price-time priority. Event-driven across four services on Redis, streaming live depth and candles."></picture></a><a href="https://github.com/Rithvickkr/skizify"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-skizify-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/work-skizify.svg" width="100%" align="top" alt="Skizify. Two-sided learning marketplace with gig bidding and peer-to-peer WebRTC video built right in."></picture></a></p>
 
-## Skills
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,postgresql,prisma,git,github,npm,bun,pnpm,yarn,vite,postman,docker,java,firebase,aws,prometheus,grafana,figma,angular,c,py,redis,replit,rust,vscode,vercel&perline=8" alt="Skills" />
-</p>
+<p align="right"><sub>Source: <a href="https://github.com/yashop7/StanX">StanX</a>, <a href="https://github.com/yashop7/Centralized-Exchange">Exchange</a>, <a href="https://github.com/yashop7/GSOC-2025-JITSI">Jitsi report</a></sub></p>
 
-## GitHub Stats
-<p align="center">
-  <!-- Light Mode -->
-<!--   <a href="#github-stats" title="GitHub Stats"><img src="https://github-readme-stats.vercel.app/api?username=yashop7&theme=light&title_color=131820&icon_color=131820&bg_color=FFFFFF" alt="GitHub Stats" height="160" /></a>
-  <a href="#github-stats" title="Top Languages"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashop7&layout=donut&theme=light&title_color=131820&icon_color=131820&bg_color=FFFFFF" alt="Top Languages" height="160" /></a>
-  <!-- Dark Mode --> 
- <a href="#github-stats"><img src="https://github-readme-stats.vercel.app/api?username=yashop7&theme=dark&hide_border=true&bg_color=11151C" alt="GitHub Stats Dark" height="160" /></a>
-  <a href="#github-stats"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yashop7&layout=donut&theme=dark&hide_border=true&bg_color=11151C" alt="Top Languages Dark" height="160" /></a> 
-</p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/field-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/field.svg" width="100%" align="top" alt="Summer of Bitcoin 2025 took 68 of 5,035 applicants, drawn as 5,035 dots with one marked as me. Google Summer of Code 2025 took 1,280 of 15,240 the same summer."></picture></p>
 
-## Contact & Socials
-<p align="center">
-  <a href="https://linkedin.com/in/yash-gussian-462611299"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://twitter.com/yashtwt7"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" /></a>
-<a href="https://mail.google.com/mail/?view=cm&to=yash280407@gmail.com" target="_blank">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-</p>
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/year-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/year.svg" width="100%" align="top" alt="My GitHub contributions over the last year, drawn as halftone dots and redrawn every day"></picture></p>
 
+<p><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/close-m.svg"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/close.svg" width="100%" align="top" alt="Got an idea? Your idea and my build, matched like two orders."></picture><a href="mailto:yash280407@gmail.com"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/link-email.svg" width="33.33%" align="top" alt="Email yash280407@gmail.com"></a><a href="https://cal.com/yash-g"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/link-call.svg" width="33.33%" align="top" alt="Book a call"></a><a href="https://drive.google.com/file/d/1AVwRigbRT6N8zVhk-vDPgkEZeEvNc2J4/view"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/link-resume.svg" width="33.33%" align="top" alt="Resume"></a><a href="https://yashtwt.me"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/link-site.svg" width="33.33%" align="top" alt="Portfolio, yashtwt.me"></a><a href="https://linkedin.com/in/yash-gussian-462611299"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/link-linkedin.svg" width="33.33%" align="top" alt="LinkedIn"></a><a href="https://x.com/yashtwt7"><img src="https://raw.githubusercontent.com/yashop7/yashop7/main/assets/link-x.svg" width="33.33%" align="top" alt="X, @yashtwt7"></a></p>
